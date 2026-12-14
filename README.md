@@ -231,26 +231,8 @@ Learning and implementing system design concepts, architecture patterns and scal
 B.Tech — Computer Science and Engineering  
 2024 – 2028 | CGPA: 8.51
 
-**Narayana Junior College, Kadapa**
 
-Intermediate — MPC  
-2022 – 2024 | 95.5%
 
----
-
-<!-- ================= CERTIFICATIONS ================= -->
-
-## 📜 Certifications
-
-- [Microsoft Power Platform Fundamentals](https://www.credly.com/users/krishnam-harsha-vardhan/badges#credly) — 2025
-- [Microsoft Office Specialist: Excel 2019 Associate](https://www.credly.com/users/krishnam-harsha-vardhan/badges#credly) — 2024
-- [Oracle Java Foundations](https://academy.oracle.com/) — 2025
-- [Oracle Database Foundations](https://academy.oracle.com/) — 2025
-- [Cisco C++ Essentials 2](https://www.netacad.com/) — 2025
-- [HackerRank SQL Basic](https://www.hackerrank.com/profile/clean_food_99)
-- [HTML and CSS in Depth — Coursera](https://www.coursera.org/user/20977acdbe6e1947faac2442a236cc27) — 2025
-
----
 
 <!-- ================= GITHUB STATS ================= -->
 
