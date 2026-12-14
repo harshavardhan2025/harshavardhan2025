@@ -270,7 +270,7 @@ B.Tech — Computer Science and Engineering
 
 <!-- ================= CONNECT ================= -->
 
-## 🤝 Connect With Me
+## 🤝 Connect With Me.
 
 <p align="center">
   <a href="mailto:kharshav67@gmail.com">
