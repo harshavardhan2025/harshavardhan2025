@@ -239,8 +239,8 @@ B.Tech — Computer Science and Engineering
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=harshavardhan2025&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshavardhan2025&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=harshavardhan2025&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshavardhan2025&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 <p align="center">
