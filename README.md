@@ -1,33 +1,32 @@
 
-<!-- ================= HEADER ================= -->
 
-<h1 align="center">Hi 👋, I'm Harsha Vardhan Krishnam</h1>
+\<!-- ================= HEADER ================= -->
 
-<h3 align="center">
-  Software Engineer | Full Stack Developer | C++ Programmer | Agentic AI Enthusiast
-</h3>
+\<h1 align="center">Hi 👋, I'm Harsha Vardhan Krishnam\</h1>
 
-<p align="center">
-  <a href="https://github.com/harshavardhan2025">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/u/harshav999/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>
-  <a href="https://www.linkedin.com/in/krishnam-harsha-vardhan-413901333/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.codechef.com/users/clean_food_99">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-  </a>
-  <a href="mailto:kharshav67@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+\<h3 align="center">
+&#x20; Software Engineer | Full Stack Developer | C++ Programmer | Agentic AI Enthusiast
+\</h3>
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/harshavardhan2025](https://github.com/harshavardhan2025)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://leetcode.com/u/harshav999/](https://leetcode.com/u/harshav999/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/krishnam-harsha-vardhan-413901333/](https://www.linkedin.com/in/krishnam-harsha-vardhan-413901333/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.codechef.com/users/clean_food_99](https://www.codechef.com/users/clean_food_99)">
+&#x20;   \<img src="[https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:kharshav67\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
 
 ---
-
-<!-- ================= ABOUT ================= -->
 
 ## 👨‍💻 About Me
 
@@ -43,250 +42,155 @@ I'm a Computer Science and Engineering student at **Aditya University (2024–20
 
 ---
 
-<!-- ================= SKILLS ================= -->
-
 ## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,python,java,js](https://skillicons.dev/icons?i=c,cpp,python,java,js)" />
+\</p>
 
-### 🌐 Frontend & Backend
+### 🌐 Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,fastapi" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,vite,tailwind](https://skillicons.dev/icons?i=html,css,react,vite,tailwind)" />
+\</p>
+
+### ⚙️ Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi](https://skillicons.dev/icons?i=nodejs,express,fastapi)" />
+\</p>
 
 ### 🗄️ Databases
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite](https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite)" />
+\</p>
 
-### 🤖 Agentic AI & AI Technologies
+### 🤖 AI & Machine Learning
 
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,sklearn](https://skillicons.dev/icons?i=pytorch,sklearn)" />
+\</p>
 
-### ⚙️ Tools & Platforms
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square\&logo=langchain\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/LangGraph-000000?style=flat-square&logo=langgraph&logoColor=white](https://img.shields.io/badge/LangGraph-000000?style=flat-square\&logo=langgraph\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/RAG-6C63FF?style=flat-square](https://img.shields.io/badge/RAG-6C63FF?style=flat-square)"/>
+&#x20; \<img src="[https://img.shields.io/badge/LLMs-412991?style=flat-square](https://img.shields.io/badge/LLMs-412991?style=flat-square)"/>
+&#x20; \<img src="[https://img.shields.io/badge/AI_Agents-00897B?style=flat-square](https://img.shields.io/badge/AI_Agents-00897B?style=flat-square)"/>
+\</p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
-  <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white"/>
-</p>
+### 🔧 Tools & Platforms
 
----
-
-<!-- ================= CODING ================= -->
-
-## 🧩 Competitive Programming
-
-| Platform | Achievement | Profile |
-|---|---|---|
-| LeetCode | 800+ Problems Solved | [View Profile](https://leetcode.com/u/harshav999/) |
-| CodeChef | ⭐ 2-Star Coder | [View Profile](https://www.codechef.com/users/clean_food_99) |
-| GeeksforGeeks | 110+ Problems Solved | [View Profile](https://www.geeksforgeeks.org/profile/kharshznmw) |
-| HackerRank | SQL Basic Certificate | [View Profile](https://www.hackerrank.com/profile/clean_food_99) |
-
-**Problem-Solving Topics**
-
-Arrays · Strings · Hashing · Binary Search · Sliding Window · Recursion · Backtracking · Greedy · Trees · Graphs · Dynamic Programming
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,render](https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,render)" />
+\</p>
 
 ---
-
-<!-- ================= PROJECTS ================= -->
 
 ## 🚀 Featured Projects
 
-### 🏥 1. MediDesk AI — Hospital Management & AI Appointment Platform
+### 1. MediDesk – AI-Powered Hospital Appointment System
 
-A full-stack hospital management platform featuring an administration dashboard and an AI-powered Telegram appointment assistant.
+- AI-powered patient assistance through Telegram.
+- Hospital appointment booking and scheduling.
+- FastAPI backend with SQLAlchemy.
+- RAG-powered hospital knowledge assistant.
+- LangGraph-based AI orchestration.
 
-**Tech Stack:** React, FastAPI, LangGraph, Groq, PostgreSQL, pgvector, WebSockets.
+**Technologies:** Python, FastAPI, React, SQLite, PostgreSQL, LangGraph, Groq.
 
-- Built multi-agent workflows for appointment booking, cancellation, status tracking and hospital knowledge retrieval.
-- Integrated RAG-based knowledge assistance and real-time dashboard updates.
+### 2. PlotPin – Direct Peer-to-Peer Real Estate Marketplace
 
-<p>
-  <a href="https://medidesk-27.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://github.com/harshavardhan2025/MediDesk_Ai">
-    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+- Direct property discovery between owners and buyers.
+- Map-based property exploration.
+- Authentication and property management.
+- Real estate marketplace without brokerage.
 
-### 🏡 2. PlotPin — Peer-to-Peer Real Estate Marketplace
+**Technologies:** React, Node.js, Express, Supabase, PostgreSQL, Leaflet.
 
-A zero-brokerage real estate marketplace connecting property owners directly with potential buyers.
+### 3. Workzy – Smart Service Finder
 
-**Tech Stack:** React, Node.js, Express, Supabase, PostgreSQL, Leaflet.
+- Connects users with local service professionals.
+- AI-powered service recommendations.
+- Booking, reviews and worker management.
+- Role-based user, worker and admin functionality.
 
-- Implemented property listings, authentication and database operations.
-- Developed interactive map-based property discovery.
+**Live Demo:** [https://smart-service-finder-g36f.vercel.app/](https://smart-service-finder-g36f.vercel.app/)
 
-<p>
-  <a href="https://plotpin-s4a9.onrender.com">
-    <img src="https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=render&logoColor=white"/>
-  </a>
-  <a href="https://github.com/harshavardhan2025/Plotpin">
-    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+**Technologies:** React, Node.js, Express, MongoDB, AI.
 
-### 🛠️ 3. Workzy — AI-Powered Smart Service Finder
+### 4. Eatly – Online Food Ordering Platform
 
-A platform connecting users with local service providers through personalized recommendations.
+- Restaurant food ordering application.
+- User authentication and menu management.
+- FastAPI backend and MongoDB integration.
 
-**Tech Stack:** MongoDB, Express, React, Node.js.
+**Live Demo:** [https://eatly-food.vercel.app/](https://eatly-food.vercel.app/)
 
-- Developed service discovery, booking and review functionality.
-- Integrated AI-powered assistance and Google OAuth authentication.
-
-<p>
-  <a href="https://smart-service-finder-g36f.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://github.com/harshavardhan2025/Smart-Service-Finder">
-    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-### 🍽️ 4. Eatly — Online Food Ordering Application
-
-A full-stack restaurant-focused food ordering application.
-
-**Tech Stack:** React, Python, FastAPI, MongoDB, JWT.
-
-- Developed a responsive food browsing and ordering interface.
-- Implemented REST APIs and JWT-based authentication.
-
-<p>
-  <a href="https://eatly-food.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://github.com/harshavardhan2025/Eatly">
-    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-### 🗄️ 5. Attendance Management System
-
-Java desktop application for attendance tracking, database management and report generation.
-
-**Tech Stack:** Java, JDBC, MySQL.
-
-[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshavardhan2025/Attendance-Management-System)
-
-### 📅 6. College Event Management System
-
-A full-stack application for managing college events and related workflows.
-
-**Tech Stack:** MERN Stack.
-
-[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshavardhan2025/COLLEGE_EVENT_MANAGEMENT)
-
-### 🧠 7. DSA Problem Solving
-
-C++ solutions covering data structures, algorithms and competitive programming.
-
-[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshavardhan2025/DSA_problem_sloving)
-
-### 🏗️ 8. System Design
-
-Learning and implementing system design concepts, architecture patterns and scalability techniques.
-
-[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshavardhan2025/System-Design)
+**Technologies:** React, Vite, FastAPI, MongoDB.
 
 ---
-
-<!-- ================= EXPERIENCE ================= -->
-
-## 💼 Experience
-
-**Full Stack Development Intern — Technical Hub Private Limited**
-
-📅 May 2026 – June 2026
-
-- Worked on full-stack application development using React, Node.js, Express and MongoDB.
-- Developed RESTful APIs and integrated authentication and database operations.
-- Built responsive interfaces and worked with deployment workflows.
-
----
-
-<!-- ================= EDUCATION ================= -->
-
-## 🎓 Education
-
-**Aditya University, Kakinada**
-
-B.Tech — Computer Science and Engineering  
-2024 – 2028 | CGPA: 8.51
-
-
-
-
-<!-- ================= GITHUB STATS ================= -->
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=harshavardhan2025&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&hide_rank=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshavardhan2025&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-stats-extended.vercel.app/api?username=harshavardhan2025&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&hide_rank=true](https://github-stats-extended.vercel.app/api?username=harshavardhan2025\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&hide_rank=true)" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=harshavardhan2025&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=harshavardhan2025\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=harshavardhan2025&theme=tokyonight&hide_border=true" width="70%" />
-</p>
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harshavardhan2025&theme=tokyo-night&hide_border=true" width="100%" />
-</p>
+\<p align="center">
+&#x20; \<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=harshavardhan2025&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=harshavardhan2025\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
-<!-- ================= CURRENT FOCUS ================= -->
+## 💻 Competitive Programming
+
+\<p align="center">
+&#x20; \<a href="[https://leetcode.com/u/harshav999/](https://leetcode.com/u/harshav999/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-harshav999-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-harshav999-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.codechef.com/users/clean_food_99](https://www.codechef.com/users/clean_food_99)">
+&#x20;   \<img src="[https://img.shields.io/badge/CodeChef-clean__food__99-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-clean__food__99-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.hackerrank.com/](https://www.hackerrank.com/)">
+&#x20;   \<img src="[https://img.shields.io/badge/HackerRank-SQL-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-SQL-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
+
+---
+
+## 🏆 Certifications
+
+- Cisco – C++ Essentials 2
+- Oracle – Database Foundations
+- Microsoft – Power Platform Fundamentals
+- Microsoft – GitHub Copilot Certification
+- Microsoft Office Specialist – Excel Associate
+- Coursera – HTML and CSS in Depth
+- GitHub – Foundations Learning Track
+
+---
 
 ## 🎯 Current Focus
 
-- Strengthening Data Structures and Algorithms using C++.
-- Mastering Dynamic Programming, Trees and Graphs.
-- Building scalable backend applications using Python and FastAPI.
-- Exploring Agentic AI, LangGraph, RAG and LLM applications.
-- Learning system design and software architecture.
-- Building and deploying real-world applications.
+- Advanced Data Structures and Algorithms
+- Backend Development with Python and FastAPI
+- Machine Learning and Deep Learning
+- Agentic AI and Multi-Agent Systems
+- System Design and Software Engineering
 
 ---
 
-<!-- ================= CONNECT ================= -->
+## 🤝 Connect With Me
 
-## 🤝 Connect With Me.
+\<p align="center">   \<a href="[https://www.linkedin.com/in/krishnam-harsha-vardhan-413901333/](https://www.linkedin.com/in/krishnam-harsha-vardhan-413901333/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>   \</a>   \<a href="mailto\:kharshav67\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail)"/>   \</a>   \<a href="[https://github.com/harshavardhan2025](https://github.com/harshavardhan2025)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)"/>   \</a> \</p>
 
-<p align="center">
-  <a href="mailto:kharshav67@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/krishnam-harsha-vardhan-413901333/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/harshavardhan2025">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/u/harshav999/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>
-</p>
+\<p align="center">   \<b>Building • Learning • Solving • Innovating\</b> \</p>
 
-<p align="center">
-  <b>Building. Learning. Solving. Improving. 🚀</b>
-</p>
+\<p align="center">
+&#x20; \<i>Thanks for visiting my profile! ⭐\</i>
+\</p>
