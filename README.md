@@ -184,7 +184,7 @@ Full-stack restaurant ordering application.
   />
 </p>
 
-<h3 align="center">🚀 3D Contribution Activity</h3>
+<h3 align="center">🚀 Contribution Activity</h3>
 
 <p align="center">
   <img
