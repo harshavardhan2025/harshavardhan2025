@@ -156,7 +156,7 @@ I'm a Computer Science and Engineering student at **Aditya University (2024–20
 <p><b>Tech:</b> React · Node.js · Express · Supabase · PostgreSQL · Leaflet · MapLibre</p>
 
 <p>
-<a href="https://plotpin-frontend.onrender.com/">
+<a href="https://plotpin-s4a9.onrender.com/explore">
 <img src="https://img.shields.io/badge/LIVE_DEMO-Visit-2E8B57?style=for-the-badge&logo=render&logoColor=white"/>
 </a>
 <a href="https://github.com/harshavardhan2025/Plotpin">
