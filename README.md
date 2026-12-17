@@ -42,7 +42,7 @@ I'm a Computer Science and Engineering student at **Aditya University (2024–20
 - 💻 Primary programming language: C++.
 - 📊 Focused on Data Structures and Algorithms.
 - 🌐 Building full-stack applications using MERN and Python.
-- ⟡  Exploring Agentic AI, LLMs, RAG and AI Agents.
+- ⟡   Exploring Agentic AI, LLMs, RAG and AI Agents.
 - ⚙️ Interested in backend engineering and system design.
 - 🚀 Passionate about building practical software solutions.
 
