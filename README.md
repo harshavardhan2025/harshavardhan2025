@@ -1,37 +1,33 @@
 
-<!-- ================================================= -->
-<!--                  PROFILE HEADER                   -->
-<!-- ================================================= -->
-
-<h1 align="center">Hi 👋, I'm Harsha Vardhan Krishnam</h1>
-
-<h3 align="center">
-  CSE Student | Full Stack Developer | C++ Programmer | Agentic AI Enthusiast
-</h3>
+<!-- =============== PREMIUM ANIMATED PROFILE HEADER =============== -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8B9DFF&center=true&vCenter=true&width=650&lines=Building+Practical+Software+Solutions;Exploring+Agentic+AI+%26+LLMs;Passionate+about+DSA+%26+Problem+Solving;Full+Stack+Developer+in+Progress" alt="Typing SVG"/>
+  <img
+    src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,15:0B1120,30:172554,50:3730A3,70:6D28D9,85:312E81,100:020617&height=280&section=header&text=HARSHA%20VARDHAN%20KRISHNAM&fontSize=43&fontColor=E0F2FE&fontAlignY=40&desc=FULL%20STACK%20DEVELOPER%20%7C%20AGENTIC%20AI%20ENGINEER&descSize=16&descAlignY=57&descColor=67E8F9&animation=twinkling"
+    width="100%"
+    alt="Animated 3D Developer Header"
+  />
 </p>
 
 <p align="center">
-  <a href="https://github.com/harshavardhan2025">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/u/harshav999/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>
-  <a href="https://www.linkedin.com/in/krishnam-harsha-vardhan-413901333/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.codechef.com/users/clean_food_99">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-  </a>
-  <a href="mailto:kharshav67@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=850&height=35&lines=Building+Real-World+Software+Solutions;Exploring+Agentic+AI+%26+LLMs;Passionate+about+DSA+%26+Problem+Solving;Turning+Ideas+Into+Intelligent+Applications"
+    alt="Typing Animation"
+  />
 </p>
 
----
+<p align="center">
+  <a href="https://github.com/harshavardhan2025"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://leetcode.com/u/harshav999/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+  <a href="https://www.linkedin.com/in/krishnam-harsha-vardhan-413901333/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.codechef.com/users/clean_food_99"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a>
+  <a href="mailto:kharshav67@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+
+<!-- =============== END HEADER =============== -->
+
+<!-- =============== END HEADER =============== -->
+
 
 <!-- ================================================= -->
 <!--                    ABOUT ME                       -->
@@ -41,12 +37,13 @@
 
 I'm a Computer Science and Engineering student at **Aditya University (2024–2028)**, passionate about software engineering, problem-solving, full-stack development, and emerging AI technologies.
 
+
 - 🎓 Pursuing B.Tech in Computer Science and Engineering.
 - 💻 Primary programming language: C++.
-- 🧠 Focused on Data Structures and Algorithms.
+- 📊 Focused on Data Structures and Algorithms.
 - 🌐 Building full-stack applications using MERN and Python.
-- 🤖 Exploring Agentic AI, LLMs, RAG and AI Agents.
-- 🏗️ Interested in backend engineering and system design.
+- ⟡  Exploring Agentic AI, LLMs, RAG and AI Agents.
+- ⚙️ Interested in backend engineering and system design.
 - 🚀 Passionate about building practical software solutions.
 
 ---
