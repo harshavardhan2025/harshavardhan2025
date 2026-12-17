@@ -135,7 +135,7 @@ I'm a Computer Science and Engineering student at **Aditya University (2024–20
 <a href="https://medidesk-27.vercel.app/">
 <img src="https://img.shields.io/badge/LIVE_DEMO-Visit-2E8B57?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-<a href="https://github.com/harshavardhan2025/MediDesk">
+<a href="https://github.com/harshavardhan2025/MediDesk_AI">
 <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
