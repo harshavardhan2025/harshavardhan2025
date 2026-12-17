@@ -103,59 +103,133 @@ I'm a Computer Science and Engineering student at **Aditya University (2024–20
 <!--                  FEATURED PROJECTS                -->
 <!-- ================================================= -->
 
-## 🚀 Featured Projects
 
-### 🏥 MediDesk – AI Hospital Appointment System
+<!-- =============== FEATURED PROJECTS =============== -->
 
-AI-powered hospital appointment platform with Telegram integration, FastAPI, LangGraph and RAG.
+<h2 align="center">🚀 Featured Projects</h2>
 
-- Appointment booking and scheduling.
-- Hospital administration dashboard.
-- AI-powered patient assistance.
-- Knowledge retrieval using RAG.
-- Dynamic doctor and appointment management.
+<p align="center">
+  Building real-world applications through Full Stack Development and AI Engineering.
+</p>
 
-**Tech:** Python, FastAPI, React, SQLAlchemy, LangGraph, Groq.
+<table>
+<tr>
 
-🔗 [Live Demo](https://medidesk-27.vercel.app/)
+<!-- MEDIDESK -->
+<td width="50%" valign="top">
 
-### 📍 PlotPin – Real Estate Marketplace
+<h3>🏥 MediDesk</h3>
+<p><b>AI Hospital Appointment System</b></p>
+<p>AI-powered hospital platform with Telegram integration and intelligent patient assistance.</p>
 
-Direct peer-to-peer real estate marketplace connecting property owners and buyers.
+<ul>
+<li>🤖 Telegram AI Assistant</li>
+<li>📅 Dynamic appointment scheduling</li>
+<li>🏥 Hospital admin dashboard</li>
+<li>🧠 RAG + LangGraph workflows</li>
+</ul>
 
-- Direct property discovery.
-- Map-based property exploration.
-- Authentication and property management.
-- Location-based property discovery.
+<p><b>Tech:</b> Python · FastAPI · React · SQLAlchemy · LangGraph · Groq · PostgreSQL</p>
 
-**Tech:** React, Node.js, Express, Supabase, PostgreSQL, Leaflet.
+<p>
+<a href="https://medidesk-27.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-Visit-2E8B57?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://github.com/harshavardhan2025/MediDesk">
+<img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
-### 🛠️ Workzy – Smart Service Finder
+</td>
 
-A platform connecting customers with local service professionals.
+<!-- PLOTPIN -->
+<td width="50%" valign="top">
 
-- Customer and worker dashboards.
-- AI-based service recommendations.
-- Booking and review management.
-- Service discovery and trust features.
+<h3>📍 PlotPin</h3>
+<p><b>Direct Real Estate Marketplace</b></p>
+<p>Peer-to-peer platform connecting property owners and buyers directly.</p>
 
-**Tech:** React, Node.js, Express, MongoDB.
+<ul>
+<li>🏡 Property listing and discovery</li>
+<li>🗺️ Interactive map exploration</li>
+<li>👤 Authentication and management</li>
+<li>📌 Location-based discovery</li>
+</ul>
 
-🔗 [Live Demo](https://smart-service-finder-g36f.vercel.app/)
+<p><b>Tech:</b> React · Node.js · Express · Supabase · PostgreSQL · Leaflet · MapLibre</p>
 
-### 🍽️ Eatly – Restaurant Ordering Platform
+<p>
+<a href="https://plotpin-frontend.onrender.com/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-Visit-2E8B57?style=for-the-badge&logo=render&logoColor=white"/>
+</a>
+<a href="https://github.com/harshavardhan2025/Plotpin">
+<img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
-Full-stack restaurant ordering application.
+</td>
+</tr>
 
-- Food browsing and ordering.
-- Backend API integration.
-- Authentication and order management.
+<tr>
 
-**Tech:** React, FastAPI, MongoDB.
+<!-- WORKZY -->
+<td width="50%" valign="top">
 
-🔗 [Live Demo](https://eatly-food.vercel.app/)
+<h3>🛠️ Workzy</h3>
+<p><b>Smart Service Finder</b></p>
+<p>Full-stack marketplace connecting customers with local service professionals.</p>
 
----
+<ul>
+<li>👥 Customer and worker dashboards</li>
+<li>🤖 AI service recommendations</li>
+<li>📅 Booking and review management</li>
+<li>📍 Location-based discovery</li>
+</ul>
+
+<p><b>Tech:</b> React · Node.js · Express · MongoDB · AI Integration</p>
+
+<p>
+<a href="https://smart-service-finder-g36f.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-Visit-2E8B57?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://github.com/harshavardhan2025/Smart-Service-Finder">
+<img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+
+<!-- EATLY -->
+<td width="50%" valign="top">
+
+<h3>🍽️ Eatly</h3>
+<p><b>Restaurant Ordering Platform</b></p>
+<p>Full-stack restaurant application for food browsing and online ordering.</p>
+
+<ul>
+<li>🍕 Food and menu exploration</li>
+<li>🛒 Ordering functionality</li>
+<li>🔐 User authentication</li>
+<li>📦 Order management</li>
+</ul>
+
+<p><b>Tech:</b> React · FastAPI · MongoDB · JavaScript · REST API</p>
+
+<p>
+<a href="https://eatly-food.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-Visit-2E8B57?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://github.com/harshavardhan2025/Eatly">
+<img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<!-- =============== END PROJECTS =============== -->
+
 
 <!-- ================================================= -->
 <!--                 GITHUB ANALYTICS                  -->
